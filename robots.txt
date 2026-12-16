@@ -96,3 +96,4 @@ Allow: /
 # Sitemap
 
 Sitemap: https://grzybicki.github.io/durr-dental-knowledge-base/sitemap.xml
+Sitemap: https://grzybicki.github.io/durr-dental-knowledge-base/sitemap.txt
